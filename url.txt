@@ -1,1 +1,1 @@
-(Isi dengan tautan dashboard Streamlit Community Cloud setelah deploy)
+https://submission-xgt8w5ptghswhc6gnr3cit.streamlit.app
